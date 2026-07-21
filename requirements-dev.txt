@@ -1,0 +1,126 @@
+# Termux Setup Pro - Development Requirements
+# Version: 2.0
+# Python: 3.11+
+
+# ============================================
+# PRODUCTION DEPENDENCIES
+# ============================================
+
+# Core UI & Display
+rich>=13.0.0,<14.0.0
+
+# HTTP Requests
+requests>=2.31.0,<3.0.0
+
+# HTTP Core
+urllib3>=2.0.0,<3.0.0
+
+# SSL Certificates
+certifi>=2023.0.0
+
+# Character Encoding
+charset-normalizer>=3.0.0
+
+# Internationalized Domain Names
+idna>=3.0.0
+
+# Type Extensions
+typing-extensions>=4.0.0
+
+# ============================================
+# DEVELOPMENT DEPENDENCIES
+# ============================================
+
+# Testing Framework
+pytest>=7.4.0,<8.0.0
+pytest-cov>=4.0.0
+pytest-xdist>=3.0.0
+
+# Code Formatting
+black>=23.0.0,<24.0.0
+isort>=5.12.0
+
+# Code Linting
+flake8>=6.0.0,<7.0.0
+pylint>=3.0.0
+mypy>=1.0.0,<2.0.0
+
+# Code Quality
+bandit>=1.7.0
+safety>=2.3.0
+
+# ============================================
+# ENHANCEMENT DEPENDENCIES
+# ============================================
+
+# Terminal Enhancements
+colorama>=0.4.6
+termcolor>=2.0.0
+
+# Configuration Files
+pyyaml>=6.0.0
+toml>=0.10.0
+
+# System Monitoring
+psutil>=5.9.0
+
+# Date/Time Handling
+python-dateutil>=2.8.0
+pytz>=2023.0
+
+# Network Tools (Optional)
+socks>=1.0.0
+pysocks>=1.7.0
+
+# ============================================
+# DOCUMENTATION DEPENDENCIES
+# ============================================
+
+# Documentation Generation
+sphinx>=7.0.0
+sphinx-rtd-theme>=2.0.0
+myst-parser>=2.0.0
+
+# ============================================
+# PRE-COMMIT HOOKS
+# ============================================
+
+pre-commit>=3.0.0
+
+# ============================================
+# BUILD & PACKAGING
+# ============================================
+
+build>=1.0.0
+twine>=4.0.0
+wheel>=0.40.0
+setuptools>=68.0.0
+
+# ============================================
+# SECURITY TESTING
+# ============================================
+
+# For security auditing
+pip-audit>=2.0.0
+
+# ============================================
+# PROFILING & DEBUGGING
+# ============================================
+
+line-profiler>=4.0.0
+memory-profiler>=0.61.0
+py-spy>=0.3.0
+
+# ============================================
+# ADDITIONAL TOOLS
+# ============================================
+
+# Interactive Debugging
+ipython>=8.0.0
+
+# Progress Bars (Rich already includes)
+# tqdm>=4.0.0  # Uncomment if needed
+
+# Async Support
+# aiohttp>=3.8.0  # Uncomment if needed
+# asyncio>=3.4.0  # Uncomment if needed
